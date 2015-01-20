@@ -1,7 +1,7 @@
-# Clone the git repository
+## Clone the git repository
 
-# Run the maven build
+## Run the maven build
 
-# Run web service with jetty-runner
+## Run web service with jetty-runner
 
-# Set up in Intellij
+## Set up in Intellij
