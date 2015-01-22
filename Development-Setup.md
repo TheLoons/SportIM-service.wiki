@@ -13,7 +13,12 @@ To clone the main SportIM-service database structure, first create a new databas
 To build the service project, from your SportIM-service directory, run `mvn clean package`. This will build the project and generate a war file (`sportim.war`) in the `target` directory.
 
 To run your built project, set the following environment variables:
-* `DATABASE_URL` - the jdbc connection URL for your database instance, including the database name
+* `DATABASE_URL` - the jdbc connection URL for your database instance, including the database name (ex: `jdbc:mysql://www.mydatabasehost.com/mysportimdb?autoReconnect=true&interactiveClient=true`)
 * `DATABASE_USER` - the user to connect to the database as
 * `DATABASE_PWD` - the database user's password
 * `ENCRYPTION_PASSWORD` - password to use for authentication token encryption
+* `PORT` - the port you want to run the service on
+
+Run the service from your root SportIM service directory with:
+
+`target/dependency/jetty-runner.jar --port $PORT target/sportim.war`
