@@ -1,7 +1,19 @@
-## Clone the git repository
+### Prerequisites
+* Intellij Ultimate 13+
+* Maven
+* Java 7+
+* MySQL database
 
-## Run the maven build
+### Database setup
+After cloning the SportIM-service git repository, you'll need access to a SportIM MySQL database. If you already have access to one, you may skip this section.
 
-## Run web service with jetty-runner
+To clone the main SportIM-service database structure, first create a new database on your MySQL instance. Then, run the `dbbuildscript.sql` script in the `scripts` directory against your new database. All needed tables are created by this script.
 
-## Set up in Intellij
+### Building and running the project
+To build the service project, from your SportIM-service directory, run `mvn clean package`. This will build the project and generate a war file (`sportim.war`) in the `target` directory.
+
+To run your built project, set the following environment variables:
+* `DATABASE_URL` - the jdbc connection URL for your database instance, including the database name
+* `DATABASE_USER` - the user to connect to the database as
+* `DATABASE_PWD` - the database user's password
+* `ENCRYPTION_PASSWORD` - password to use for authentication token encryption
