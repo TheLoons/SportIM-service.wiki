@@ -22,3 +22,6 @@ To run your built project, set the following environment variables:
 Run the service from your root SportIM service directory with:
 
 `target/dependency/jetty-runner.jar --port $PORT target/sportim.war`
+
+### Intellij Setup
+This section contains an overview of how to set up the SportIM service for development in Intellij. Intellij Ultimate is required if you want to build web artifacts outside of the Maven build.
