@@ -13,8 +13,8 @@
 - User
 
 ### Plugin APIs
-- Soccer
-    - Session
+- [Soccer](https://github.com/TheLoons/SportIM-service/wiki/Soccer-Statistics-API)
+    - [Session](https://github.com/TheLoons/SportIM-service/wiki/Soccer-Session-API)
     - Goal
     - Foul
     - Pass
