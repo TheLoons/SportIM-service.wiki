@@ -1,7 +1,7 @@
 The passing API allows you to record and retrieve passes made during an event. After getting a [session ID](https://github.com/TheLoons/SportIM-service/wiki/Soccer-Session-API), send that in a 'session' header, in addition to your usual 'token' header with your authentication token for the following calls:
 
-### Add fouls
-To add a foul (including red or yellow cards), make a POST call to:
+### Add passes
+To add a pass, make a POST call to:
 
     soccer/pass/{eventID}
 
