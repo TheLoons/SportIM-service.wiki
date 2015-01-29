@@ -1,0 +1,17 @@
+### Table of Contents
+- [Development Setup](https://github.com/TheLoons/SportIM-service/wiki/Development-Setup)
+- [API Documentation](https://github.com/TheLoons/SportIM-service/wiki/API-Documentation)
+    - General Usage
+    - Main APIs
+        - Event
+        - League
+        - Login
+        - Team
+        - Tournament
+        - User
+    - Plugin APIs
+        - [Soccer](https://github.com/TheLoons/SportIM-service/wiki/Soccer-Statistics-API)
+            - [Session](https://github.com/TheLoons/SportIM-service/wiki/Soccer-Session-API)
+            - Goal
+            - Foul
+            - Pass
