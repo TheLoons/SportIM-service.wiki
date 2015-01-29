@@ -4,6 +4,6 @@ To obtain a session ID, see the [Session API](https://github.com/TheLoons/SportI
 
 After receiving a session ID for your event, you can add goals, fouls, and passes by visiting the following APIs:
 
-- Goal
-- Foul
-- Pass
+- [Goal](Soccer Goal API)
+- [Foul](Soccer Foul API)
+- [Pass](Soccer Passing API)
