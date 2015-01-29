@@ -18,7 +18,7 @@ Make sure to include a 'token' header with your authentication token. You will r
         "session": "cc9d1143-1808-4d44-ac04-93c2bb49d7ac"
     }
 
-**Session Already Started**: Someone has already started a session for this event. If you want to reset the session and claim the session ID, see **Resetting a session** below.
+**Session Already Started**: Someone has already started a session for this event. If you want to reset the session and claim the session ID, see [Resetting a session](https://github.com/TheLoons/SportIM-service/wiki/Soccer-Session-API#resetting-a-session) below.
 
     {
         "status": {
