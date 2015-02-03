@@ -1,0 +1,92 @@
+### Location
+    {API_root}/soccer/stat
+
+### Getting event statistics
+To get the statistics for an event (excluding passes), use:
+
+    soccer/stats/event/{eventID}
+
+Make sure to include a 'token' header with your authentication token. You will receive one of four responses responses, all in JSON format:
+
+**Success**: You have successfully retrieved the event statistics.
+
+    {
+        "status": {
+            "code": 200,
+            "message": ""
+        },
+        "eventStats": {
+            "totalGoals": 3,
+            "totalShots": 10,
+            "totalShotsOnGoal": 7,
+            "teamStats": [
+                {
+                    "teamID": 1,
+                    "goals": 2,
+                    "goalsAgainst": 1,
+                    "shots": 6,
+                    "shotsOnGoal": 5,
+                    "fouls": 5,
+                    "yellow": 0,
+                    "red": 0,
+                    "playerStats": [
+                        {
+                            "login": "john@doe.com",
+                            "goals": 1,
+                            "goalsAgainst": 0,
+                            "shots": 2,
+                            "shotsOnGoal": 1,
+                            "fouls": 2,
+                            "yellow": 0,
+                            "red": 0
+                        },
+                        ...
+                    ]
+                },
+                ...
+            ]
+        }
+    }
+
+**Not authorized**: You did not provide an authentication token in the 'token' header, or you do not have the privileges necessary to view this event.
+
+    {
+        "status": {
+            "code": 401,
+            "message": "Not authorized"
+        }
+    }
+
+**Internal Server Error**: Something's gone wrong on the server side. Try again later and contact the server administrator.
+
+    {
+        "status": {
+            "code": 500,
+            "message": "Unable to retrieve statistics"
+        }
+    }
+
+### Getting team statistics
+For getting overall team statistics, you can use:
+
+    soccer/stats/team/{teamID}
+
+A successful result will look like:
+
+    {
+        "status": {
+            "code": 200,
+            "message": ""
+        },
+            "teamStats": {
+            "teamID": 1,
+            "goals": 25,
+            "goalsAgainst": 13,
+            "shots": 32,
+            "shotsOnGoal": 28,
+            "fouls": 15,
+            "yellow": 5,
+            "red": 2
+        }
+    }
+
