@@ -78,7 +78,7 @@ A successful result will look like:
             "code": 200,
             "message": ""
         },
-            "teamStats": {
+        "teamStats": {
             "teamID": 1,
             "goals": 25,
             "goalsAgainst": 13,
@@ -90,3 +90,30 @@ A successful result will look like:
         }
     }
 
+### Getting player statistics
+For getting overall player statistics, you can use:
+
+    soccer/stats/player?login=<login>
+
+A successful result will look like:
+
+    {
+        "status": {
+            "code": 200,
+            "message": ""
+        },
+        "playerStats": {
+            "login": "john@doe.com",
+            "goals": 10,
+            "goalsAgainst": 0,
+            "shots": 32,
+            "shotsOnGoal": 28,
+            "fouls": 15,
+            "yellow": 5,
+            "red": 2
+        }
+    }
+
+To limit the player statistics results to that player's stats for a given team, use:
+
+    soccer/stats/player?login=<login>&teamID=<teamID>
