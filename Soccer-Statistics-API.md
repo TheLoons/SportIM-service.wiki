@@ -7,3 +7,5 @@ After receiving a session ID for your event, you can add goals, fouls, and passe
 - [Goal](Soccer Goal API)
 - [Foul](Soccer Foul API)
 - [Pass](Soccer Passing API)
+
+To retrieve statistics once recorded, use the [aggregation API](Soccer Aggregation API).
