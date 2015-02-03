@@ -3,11 +3,11 @@
 - [API Documentation](API Documentation)
     - General Usage
     - Main APIs
-        - Event
-        - League
-        - Login
-        - Team
-        - Tournament
+        - [Event](Event API)
+        - [League](League API)
+        - [Login](Login)
+        - [Team](Team API)
+        - [Tournament](Tournament API)
         - [User](User API)
     - Plugin APIs
         - [Soccer](Soccer Statistics API)
