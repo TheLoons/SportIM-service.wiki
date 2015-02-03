@@ -22,7 +22,7 @@ Make sure to include a 'token' header with your authentication token. You will r
 
     {
         "status": {
-            "code": 401,
+            "code": 409,
             "message": "Session already started"
         }
     }
