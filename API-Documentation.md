@@ -18,3 +18,4 @@
     - [Goal](Soccer Goal API)
     - [Foul](Soccer Foul API)
     - [Pass](Soccer Passing API)
+    - [Stats Aggregation](Soccer Aggregation API)
