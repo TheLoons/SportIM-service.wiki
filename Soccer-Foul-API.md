@@ -8,13 +8,15 @@ To add a foul (including red or yellow cards), make a POST call to:
 With a JSON body of:
 
     {
-        "player":"john@doe.com"
+        "player":"john@doe.com",
+        "teamID":1
     }
 
 And optional "red" and "yellow" fields. For example, the following is also valid:
 
     {
         "player":"john@doe.com",
+        "teamID":1,
         "yellow":"true"
     }
 
