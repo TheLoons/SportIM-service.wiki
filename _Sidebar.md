@@ -8,7 +8,7 @@
         - Login
         - Team
         - Tournament
-        - User
+        - [User](User API)
     - Plugin APIs
         - [Soccer](Soccer Statistics API)
             - [Session](Soccer Session API)
