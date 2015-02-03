@@ -9,8 +9,10 @@ With a JSON body of:
 
     {
         "player":"john@doe.com",
+        "teamID":1
         "assist":"jane@doe.com",
-        "goalkeeper":"jim@doe.com"
+        "goalkeeper":"jim@doe.com",
+        "goalieTeamID":2
     }
 
 The backend with tally up goals, assists, and goals against (for the goalkeepers) for you. The possible responses are:
