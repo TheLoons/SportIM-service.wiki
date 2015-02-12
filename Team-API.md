@@ -9,6 +9,8 @@ To create team, POST the team JSON to rest/team, including your authentication t
         "sport":"soccer"
     }
 
+You will receive a JSON response including the ID of your new team.
+
 ### Updating a team
 To update a team's details, simply PUT to the rest/team/{teamID} with your updated JSON.
 
