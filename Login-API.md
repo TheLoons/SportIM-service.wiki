@@ -42,6 +42,6 @@ You will receive one of three responses, all in JSON format:
     {
         "status": {
             "code": 500,
-            "message": "Unable to start session"
+            "message": "Unable to login"
         }
     }
