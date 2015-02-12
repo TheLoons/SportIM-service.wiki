@@ -5,7 +5,7 @@
     - Main APIs
         - [Event](Event API)
         - [League](League API)
-        - [Login](Login)
+        - [Login](Login API)
         - [Team](Team API)
         - [Tournament](Tournament API)
         - [User](User API)
