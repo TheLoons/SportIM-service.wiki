@@ -58,6 +58,11 @@ To get all of the teams you can view, simply GET with your token in a 'token' he
 
     rest/team/view 
 
+### Get all of the teams in a league
+To get all of the teams you can view, simply GET with your token in a 'token' header on:
+
+    rest/team?league=<leagueID> 
+
 ### Deleting a team
 To delete a team, call DELETE on:
 
