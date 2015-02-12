@@ -9,6 +9,8 @@ To create league, POST the league JSON to rest/league, including your authentica
         "sport":"soccer"
     }
 
+You will receive a JSON response including the ID of your new league.
+
 ### Updating a league
 To update a league's details, simply PUT to the rest/league/{leagueID} with your updated JSON.
 
