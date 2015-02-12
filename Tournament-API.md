@@ -2,25 +2,23 @@
     {API_ROOT}/rest/tournament
 
 ### Creating a tournament
-To create tournament, POST the team JSON to rest/team, including your authentication token in the 'token' header:
+To create tournament, POST the tournament JSON to rest/tournament, including your authentication token in the 'token' header:
 
     {
-        "name":"The Loons",
-        "sport":"soccer"
+        "tournamentName":"The Loons Tournament",
+        "desc":"An awesome tournament for water fowl",
+        "leagueId":1
     }
 
-### Updating a team
-To update a team's details, simply PUT to the rest/team/{teamID} with your updated JSON.
+You will receive a JSON response including the ID of your new tournament.
 
-### Adding a player to a team
-To add a player to a team call:
+### Updating a tournament
+To update a team's details, simply PUT to the rest/tournament/{tournamentID} with your updated JSON.
 
-    rest/team/{teamID}/add?login=<player_login>
+### Viewing a tournament
+To get a tournament detail, send a GET to:
 
-### Viewing a team
-To get a team's detail, send a GET to:
-
-    rest/team/{teamID}
+    rest/tournament/{tournamentID}
 
 You will receive a response similar to:
 
@@ -29,41 +27,15 @@ You will receive a response similar to:
             "code": 200,
             "message": ""
         },
-        "team": {
+        "tournament": {
             "id": 11,
-            "name": "The Loons",
-            "owner": "ironman@stark.com",
-            "players": [
-            {
-                    "firstName": "John",
-                    "lastName": "Doe",
-                    "login": "john@doe.com"
-                },
-                {
-                    "firstName": "Tony",
-                    "lastName": "Stark",
-                    "login": "ironman@stark.com"
-                }
-            ]
+            "tournamentName": "The Loons Tournament",
+            "desc":"An awesome tournament for water fowl",
+            "leagueId":1
         }
     }
 
-### Get all of the teams for your user
-To get all of the teams you can edit, simply GET with your token in a 'token' header on:
+### Deleting a tournament
+To delete a tournament, call DELETE on:
 
-    rest/team/edit 
-
-### Get all of the teams you can view
-To get all of the teams you can view, simply GET with your token in a 'token' header on:
-
-    rest/team/view 
-
-### Get all of the teams in a league
-To get all of the teams you can view, simply GET with your token in a 'token' header on:
-
-    rest/team?league=<leagueID> 
-
-### Deleting a team
-To delete a team, call DELETE on:
-
-    rest/team/{teamID}
+    rest/tournament/{tournamentID}
