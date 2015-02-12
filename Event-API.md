@@ -62,33 +62,33 @@ To get event details, call GET on the following URL with your authentication tok
 
 If all goes well, you will receive a JSON response like the following:
 
-{
-    "status": {
-        "code": 200,
-        "message": ""
-    },
-    "event": {
-        "title": "Practice",
-        "owner": "john@doe.com",
-        "start": "2015-02-06T13:00:00.000Z",
-        "end": "2015-02-06T17:00:00.000Z",
-        "teams": [
-            {
-                "id": 81,
-                "name": "Real Salt Lake",
-                "owner": "john@test.com"
-            },
-            {
-                "id": 91,
-                "name": "Seattle Sounders",
-                "owner": "john@test.com"
-            }
-        ],
-        "players": [],
-        "id": 101,
-        "editable": true
+    {
+        "status": {
+            "code": 200,
+            "message": ""
+        },
+        "event": {
+            "title": "Practice",
+            "owner": "john@doe.com",
+            "start": "2015-02-06T13:00:00.000Z",
+            "end": "2015-02-06T17:00:00.000Z",
+            "teams": [
+                {
+                    "id": 81,
+                    "name": "Real Salt Lake",
+                    "owner": "john@test.com"
+                },
+                {
+                    "id": 91,
+                    "name": "Seattle Sounders",
+                    "owner": "john@test.com"
+                }
+            ],
+            "players": [],
+            "id": 101,
+            "editable": true
+        }
     }
-}
 
 ### Updating an event
 To update an existing event, PUT to rest/event/{eventID} with the same JSON used in the POST with any updates you'd like to make.
