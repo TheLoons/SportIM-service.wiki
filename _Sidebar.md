@@ -1,7 +1,7 @@
 ### Table of Contents
 - [Development Setup](Development Setup)
 - [API Documentation](API Documentation)
-    - General Usage
+    - [General Usage](General Usage)
     - Main APIs
         - [Event](Event API)
         - [League](League API)
