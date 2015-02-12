@@ -1,16 +1,13 @@
 ### General API Usage
-- Calling the API
-- Response format
+The [general usage](General Usage) page includes information about typical request format and responses.
 
 ### Available APIs
-- Event
-    - Single
-    - Batch
-- League
-- Login
-- Team
-- Tournament
-- User
+- [Event](Event API)
+- [League](League API)
+- [Login](Login API)
+- [Team](Team API)
+- [Tournament](Tournament API)
+- [User](User API)
 
 ### Plugin APIs
 - [Soccer](Soccer Statistics API)
