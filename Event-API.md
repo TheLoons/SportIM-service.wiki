@@ -104,3 +104,8 @@ The date strings for the start and end parameters are expected to be in UTC time
 To create multiple events at once, POST a JSON array of events as specified in **Creating an event** to:
 
     rest/events
+
+### Deleting an event
+To delete an event, call DELETE on:
+
+    rest/event/{eventID}
