@@ -14,7 +14,7 @@ To create an event, POST your event JSON to rest/event, and make sure to include
         "tournamentID":2
     }
 
-Player IDs, team IDs, and the tournament ID are optional. If included, they must be IDs of existing players, teams, or a tournament.
+[Player IDs](User API), [team IDs](Team API), and the [tournament ID](Tournament API) are optional. If included, they must be IDs of existing players, teams, or a tournament.
 
 You will receive one of four responses, all in JSON format:
 
