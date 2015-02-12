@@ -2,7 +2,7 @@
     {API_ROOT}/rest/team
 
 ### Creating a team
-To create team, POST the league JSON to rest/league, including your authentication token in the 'token' header:
+To create team, POST the team JSON to rest/team, including your authentication token in the 'token' header:
 
     {
         "name":"The Loons",
