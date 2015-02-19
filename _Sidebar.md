@@ -12,6 +12,7 @@
     - Plugin APIs
         - [Soccer](Soccer Statistics API)
             - [Session](Soccer Session API)
+            - [Time](Soccer Time API)
             - [Goal](Soccer Goal API)
             - [Foul](Soccer Foul API)
             - [Pass](Soccer Passing API)
