@@ -50,6 +50,6 @@ The backend with tally up goals, assists, and goals against (for the goalkeepers
     {
         "status": {
             "code": 500,
-            "message": "Unable to start session"
+            "message": "Unable to save goal"
         }
     }
