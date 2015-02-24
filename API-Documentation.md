@@ -13,6 +13,7 @@ The [general usage](General Usage) page includes information about typical reque
 - [Soccer](Soccer Statistics API)
     - [Session](Soccer Session API)
     - [Goal](Soccer Goal API)
+    - [Shot](Soccer Shot API)
     - [Foul](Soccer Foul API)
     - [Pass](Soccer Passing API)
     - [Stats Aggregation](Soccer Aggregation API)
