@@ -39,7 +39,7 @@ The backend with tally up goals, assists, and goals against (for the goalkeepers
 
     {
         "status": {
-            "code": 401,
+            "code": 400,
             "message": "Malformed request"
         }
     }
