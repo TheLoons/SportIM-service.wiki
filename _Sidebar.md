@@ -14,6 +14,7 @@
             - [Session](Soccer Session API)
             - [Time](Soccer Time API)
             - [Goal](Soccer Goal API)
+            - [Shot](Soccer Shot API)
             - [Foul](Soccer Foul API)
             - [Pass](Soccer Passing API)
             - [Aggregation](Soccer Aggregation API)
