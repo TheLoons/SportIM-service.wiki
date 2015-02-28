@@ -122,9 +122,9 @@ To limit the player statistics results to that player's stats for a given team, 
 ### Passing Statistics
 To get passing statistics for a player, team, or event, call `GET` on `soccer/pass` with one of the following `GET` parameters set:
 
-    - player=<login>
-    - teamID=<teamID>
-    - eventID=<eventID>
+* player=<login>
+* teamID=<teamID>
+* eventID=<eventID>
 
 **Player results**
 Player results come back in the form:
