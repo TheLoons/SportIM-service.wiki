@@ -1,5 +1,6 @@
 ### Location
     {API_root}/soccer/stat
+    {API_root}/soccer/pass
 
 ### Getting event statistics
 To get the statistics for an event (excluding passes), use:
@@ -117,3 +118,97 @@ A successful result will look like:
 To limit the player statistics results to that player's stats for a given team, use:
 
     soccer/stats/player?login=<login>&teamID=<teamID>
+
+### Passing Statistics
+To get passing statistics for a player, team, or event, call `GET` on `soccer/pass` with one of the following `GET` parameters set:
+
+    - player=<login>
+    - teamID=<teamID>
+    - eventID=<eventID>
+
+**Player results**
+Player results come back in the form:
+
+    {
+        "status": {
+            "code": 200,
+            "message": ""
+        },
+        "playerPasses": {
+            "player": "jake@doe.com",
+            "totalPassesMade": 4,
+            "totalPassesReceived": 2,
+            "passesMade": {
+                "john@doe.com": 4,
+                "jim@doe.com": 6
+            },
+            "passesReceived": {
+                "jane@doe.com": 2
+            }
+        }
+    }
+
+**Team results**
+Team results come back in the form:
+
+    {
+        "status": {
+            "code": 200,
+            "message": ""
+        },
+        "teamPasses": {
+            "teamID": 1,
+            "totalPasses": 0,
+            "passes": [
+                {
+                    "to": "john@doe.com",
+                    "from": "jane@doe.com",
+                    "count": 2
+                },
+                {
+                    "to": "jake@doe.com",
+                    "from": "jane@doe.com",
+                    "count": 2
+                }
+            ]
+        }
+    }
+
+**Event results**
+Event passing results come back in the form of:
+
+    {
+        "status": {
+            "code": 200,
+            "message": ""
+        },
+        "eventPasses": [
+            {
+                "teamID": 2,
+                "totalPasses": 5,
+                "passes": [
+                    {
+                        "to": "rimando@test.com",
+                        "from": "beckerbomb@test.com",
+                        "count": 5
+                    }
+                ]
+            },
+            {
+                "teamID": 1,
+                "totalPasses": 6,
+                "passes": [
+                    {
+                        "to": "jane@doe.com",
+                        "from": "john@doe.com",
+                        "count": 2
+                    },
+                    {
+                        "to": "jake@doe.com",
+                        "from": "jane@doe.com",
+                        "count": 4
+                    }
+                ]
+            }
+        ]
+    }
