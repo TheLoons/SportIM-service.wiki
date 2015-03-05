@@ -39,7 +39,8 @@ Make sure to include a 'token' header with your authentication token. You will r
                             "shotsOnGoal": 1,
                             "fouls": 2,
                             "yellow": 0,
-                            "red": 0
+                            "red": 0,
+                            "minutes": 90
                         },
                         ...
                     ]
@@ -111,7 +112,8 @@ A successful result will look like:
             "shotsOnGoal": 28,
             "fouls": 15,
             "yellow": 5,
-            "red": 2
+            "red": 2,
+            "minutes": 90
         }
     }
 
