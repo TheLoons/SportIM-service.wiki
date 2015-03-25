@@ -8,9 +8,14 @@ JSON example for PUT:
         "gameAlert": 1,  
         "practiceAlert": 2,  
         "meetingAlert": 3,  
-        "otherAlert": 4  
+        "otherAlert": 4,
+        "receiveEmail": 1,
+        "receiveText": 1
 }
 
-GET / PUT  
-@Path("/alert/{login}")  
-(@PathParam("login") final String login, @HeaderParam("token") final String token)  
+GET
+@Path("/alert")  
+(@QueryParam("login") final String login, @HeaderParam("token") final String token)  
+PUT  
+@Path("/alert")  
+(@HeaderParam("token") final String token)  
