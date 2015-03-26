@@ -8,8 +8,8 @@ JSON example for PUT:
         "gameAlert": 1,  
         "practiceAlert": 2,  
         "meetingAlert": 3,  
-        "otherAlert": 4,
-        "receiveEmail": 1,
+        "otherAlert": 4,  
+        "receiveEmail": 1,  
         "receiveText": 1
 }
 
