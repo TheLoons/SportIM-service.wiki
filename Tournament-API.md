@@ -39,3 +39,13 @@ You will receive a response similar to:
 To delete a tournament, call DELETE on:
 
     rest/tournament/{tournamentID}
+
+### Creating a Bracket Tournament
+
+To create a bracket tournament, first post the tournament as described above. Then, batch post all of the tournament events with the returned tournament ID. When posting these events, you must also specify an `id` and `nextEventID` field on each event. The `nextEventID` field references the `id` field of the event that follows in the bracket.
+
+For example, in the diagram below, the event with `id` 1 would have `nextEventID` 5:
+
+![](https://github.com/TheLoons/SportIM-service/blob/master/wiki/images/bracket.png)
+
+When you retrieve any of these events, the `nextEventID` field will be filled with the correct event ID from the database.
