@@ -10,7 +10,7 @@ JSON example for PUT:
         "meetingAlert": 3,  
         "otherAlert": 4,  
         "receiveEmail": 1,  
-        "receiveText": 1
+        "receiveText": 1  
 }
 
 GET
