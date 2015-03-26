@@ -7,11 +7,13 @@ To create an event, POST your event JSON to rest/event, and make sure to include
 
     {
         "title":"test event",
-        "start":"2014-12-04T00:00:00Z",
-        "end":"2014-12-04T02:00:00Z",
-        "teamIDs":[1,2],
-        "playerIDs":["fake@test.com"],
-        "tournamentID":2
+        "start":"2015-4-04T00:00:00Z",
+        "end":"2015-4-04T02:00:00Z",
+        "teamIDs":[11,101],
+        "playerIDs":["rimando@stark.com"],
+        "tournamentID":11,
+	"location": "The usual place",
+	"type": "Meeting"
     }
 
 [Player IDs](User API), [team IDs](Team API), and the [tournament ID](Tournament API) are optional. If included, they must be IDs of existing players, teams, or a tournament.
