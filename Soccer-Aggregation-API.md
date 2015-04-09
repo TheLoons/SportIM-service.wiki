@@ -121,6 +121,56 @@ To limit the player statistics results to that player's stats for a given team, 
 
     soccer/stats/player?login=<login>&teamID=<teamID>
 
+### Getting league statistics
+
+For getting overall league statistics, you can use:
+
+    soccer/stats/league/{leagueID}
+
+You will get results back in the form:
+
+    {
+        "status": {
+            "code": 200,
+            "message": ""
+        },
+        "leagueStats": {
+            "leagueID": 112,
+            "topScoringTeam": 81,
+            "topTeamScore": 12,
+            "goals": 23,
+            "shots": 39,
+            "shotsOnGoal": 30,
+            "fouls": 43,
+            "yellow": 15,
+            "red": 3,
+            "teamStats": [
+                {
+                    "teamID": 81,
+                    "goals": 12,
+                    "goalsAgainst": 5,
+                    "shots": 17,
+                    "shotsOnGoal": 14,
+                    "fouls": 24,
+                    "yellow": 7,
+                    "red": 2,
+                    "saves": 3
+                },
+                {
+                    "teamID": 91,
+                    "goals": 11,
+                    "goalsAgainst": 6,
+                    "shots": 22,
+                    "shotsOnGoal": 16,
+                    "fouls": 19,
+                    "yellow": 8,
+                    "red": 1,
+                    "saves": 0
+                }
+            ]
+        }
+    }
+
 ### Passing Statistics
 To get passing statistics for a player, team, or event, call `GET` on `soccer/pass` with one of the following `GET` parameters set:
 
