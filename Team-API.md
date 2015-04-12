@@ -11,8 +11,27 @@ To create team, POST the team JSON to rest/team, including your authentication t
 
 You will receive a JSON response including the ID of your new team.
 
+### Assigning team colors initially
+To set the team colors initially, POST the team colors JSON to rest/team/{teamID}/colors with the following JSON format:
+{
+  	"id": 11,  
+        "primaryColor": "DEADBEEF",  
+        "secondaryColor": "BEADDEAD",  
+        "tertiaryColor": "FFFF0000"  
+}
+
 ### Updating a team
 To update a team's details, simply PUT to the rest/team/{teamID} with your updated JSON.
+
+### Updating Team Colors
+To update the team colors, simply PUT to rest/team/{teamId}/colors with the following JSON format:
+
+{
+        "id": 11,  
+        "primaryColor": "DEADBEEF",  
+        "secondaryColor": "BEADDEAD",  
+        "tertiaryColor": "FFFF0000"
+}
 
 ### Adding a player to a team
 To add a player to a team call:
@@ -64,6 +83,11 @@ To get all of the teams you can view, simply GET with your token in a 'token' he
 To get all of the teams you can view, simply GET with your token in a 'token' header on:
 
     rest/team?league=<leagueID> 
+
+### Get the team colors for your team
+To get the team colors for your team, simply GET with your token in a 'token' header on:
+
+    rest/team/{id}/colors
 
 ### Deleting a team
 To delete a team, call DELETE on:
