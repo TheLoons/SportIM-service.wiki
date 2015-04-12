@@ -13,7 +13,7 @@ You will receive a JSON response including the ID of your new team.
 
 ### Assigning team colors initially
 To set the team colors initially, POST the team colors JSON to rest/team/{teamID}/colors with the following JSON format:
-    {
+    {  
   	"id": 11,  
         "primaryColor": "DEADBEEF",  
         "secondaryColor": "BEADDEAD",  
