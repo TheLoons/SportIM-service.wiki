@@ -12,3 +12,9 @@ After receiving a session ID for your event, you can start/end the game, add goa
 - [Aggregation](Soccer Aggregation API)
 
 To retrieve statistics once recorded, use the [aggregation API](Soccer Aggregation API).
+
+### Deleting statistics
+
+To delete an event's statistics, make a `DELETE` call on:
+
+    soccer/stats/event/{eventID}
