@@ -20,3 +20,5 @@ The [general usage](General Usage) page includes information about typical reque
     - [Shot](Soccer Shot API)
     - [Foul](Soccer Foul API)
 - [Ultimate Frisbee](Ultimate Frisbee Statistics API)
+    - [Point](Ultimate Frisbee Point API)
+    - [Foul](Ultimate Frisbee Foul API)
