@@ -12,8 +12,8 @@ To create an event, POST your event JSON to rest/event, and make sure to include
         "teamIDs":[11,101],
         "playerIDs":["rimando@stark.com"],
         "tournamentID":11,
-	"location": "The usual place",
-	"type": "Meeting"
+        "location": "The usual place",
+        "type": "Meeting"
     }
 
 [Player IDs](User API), [team IDs](Team API), and the [tournament ID](Tournament API) are optional. If included, they must be IDs of existing players, teams, or a tournament.
