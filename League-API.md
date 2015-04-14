@@ -65,7 +65,8 @@ To delete a league, call DELETE on:
 You can add a tournament to a league as a league table (or season schedule). Once added, you can get the results of the tournament from the appropriate sport plugin as a league standings table. To add a tournament as a league table POST to `rest/league/{id}/table` where `{id}` is the league ID with a body containing the tournament ID (as always, remember to include your authentication token):
     
     {
-      "tournamentId": 1
+      "tournamentId": 1,
+      "desc": "Season Schedule 2015"
     }
 
 ### Getting the results of a league table
