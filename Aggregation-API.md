@@ -1,13 +1,13 @@
 ### Location
-    {API_root}/soccer/stat
-    {API_root}/soccer/pass
+    {API_root}/rest/stat
+    {API_root}/rest/pass
 
 ### Getting event statistics
 To get the statistics for an event (excluding passes), use:
 
-    soccer/stats/event/{eventID}
+    rest/stats/event/{eventID}
 
-Make sure to include a 'token' header with your authentication token. You will receive one of four responses responses, all in JSON format:
+Make sure to include a 'token' header with your authentication token. You will receive one of four responses responses, all in JSON format (note the "type" field telling you which sport has been returned):
 
 **Success**: You have successfully retrieved the event statistics.
 
@@ -17,6 +17,7 @@ Make sure to include a 'token' header with your authentication token. You will r
             "message": ""
         },
         "eventStats": {
+            "type": "SOCCER",
             "totalGoals": 3,
             "totalShots": 10,
             "totalShotsOnGoal": 7,
@@ -71,7 +72,7 @@ Make sure to include a 'token' header with your authentication token. You will r
 ### Getting team statistics
 For getting overall team statistics, you can use:
 
-    soccer/stats/team/{teamID}
+    rest/stats/team/{teamID}
 
 A successful result will look like:
 
@@ -81,6 +82,7 @@ A successful result will look like:
             "message": ""
         },
         "teamStats": {
+            "type": "SOCCER",
             "teamID": 1,
             "goals": 25,
             "goalsAgainst": 13,
@@ -95,37 +97,40 @@ A successful result will look like:
 ### Getting player statistics
 For getting overall player statistics, you can use:
 
-    soccer/stats/player?login=<login>
+    rest/stats/player?login=<login>
 
-A successful result will look like:
+A successful result will look like (note that a player may have multiple sports' statistics returned):
 
     {
         "status": {
             "code": 200,
             "message": ""
         },
-        "playerStats": {
-            "login": "john@doe.com",
-            "goals": 10,
-            "goalsAgainst": 0,
-            "shots": 32,
-            "shotsOnGoal": 28,
-            "fouls": 15,
-            "yellow": 5,
-            "red": 2,
-            "minutes": 90
-        }
+        "playerStats": [
+            {
+                "type": "SOCCER",
+                "login": "john@doe.com",
+                "goals": 10,
+                "goalsAgainst": 0,
+                "shots": 32,
+                "shotsOnGoal": 28,
+                "fouls": 15,
+                "yellow": 5,
+                "red": 2,
+               "minutes": 90
+            }
+        ]
     }
 
 To limit the player statistics results to that player's stats for a given team, use:
 
-    soccer/stats/player?login=<login>&teamID=<teamID>
+    rest/stats/player?login=<login>&teamID=<teamID>
 
 ### Getting league statistics
 
 For getting overall league statistics, you can use:
 
-    soccer/stats/league/{leagueID}
+    rest/stats/league/{leagueID}
 
 You will get results back in the form:
 
@@ -135,6 +140,7 @@ You will get results back in the form:
             "message": ""
         },
         "leagueStats": {
+            "type": "SOCCER",
             "leagueID": 112,
             "topScoringTeam": 81,
             "topTeamScore": 12,
@@ -172,7 +178,7 @@ You will get results back in the form:
     }
 
 ### Passing Statistics
-To get passing statistics for a player, team, or event, call `GET` on `soccer/pass` with one of the following `GET` parameters set:
+To get passing statistics for a player, team, or event, call `GET` on `rest/pass` with one of the following `GET` parameters set:
 
 * player=\<login\>
 * teamID=\<teamID\>
