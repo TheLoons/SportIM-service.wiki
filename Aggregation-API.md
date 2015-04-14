@@ -270,3 +270,71 @@ Event passing results come back in the form of:
             }
         ]
     }
+
+### Ultimate Frisbee Statistics Format
+
+The above examples have shown the format for soccer statistics. Below are a few examples of ultimate frisbee statistics.
+
+**Team**:
+    {
+        "status": {
+            "code": 200,
+            "message": ""
+        },
+        "teamStats": {
+            "type": "ULTIMATE_FRISBEE",
+            "teamID": 310,
+            "pointsFor": 2,
+            "pointsAgainst": 1,
+            "fouls": 1
+        }
+    }
+
+**League**:
+    {
+        "status": {
+            "code": 200,
+            "message": ""
+        },
+        "leagueStats": {
+            "type": "ULTIMATE_FRISBEE",
+            "leagueID": 115,
+            "topScoringTeam": 310,
+            "topTeamScore": 2,
+            "teamStats": [
+                {
+                    "type": "ULTIMATE_FRISBEE",
+                    "teamID": 310,
+                    "pointsFor": 2,
+                    "pointsAgainst": 1,
+                    "fouls": 1
+                },
+                {
+                    "type": "ULTIMATE_FRISBEE",
+                    "teamID": 311,
+                    "pointsFor": 1,
+                    "pointsAgainst": 2,
+                    "fouls": 1
+                }
+            ],
+            "points": 3,
+            "fouls": 2
+        }
+    }
+
+**Player**:
+    {
+        "status": {
+            "code": 200,
+            "message": ""
+        },
+        "playerStats": [
+            {
+                "type": "ULTIMATE_FRISBEE",
+                "login": "rimando@rslsportim.com",
+                "pointsThrown": 2,
+                "pointsReceived": 0,
+                "fouls": 0
+            }
+        ]
+    }
