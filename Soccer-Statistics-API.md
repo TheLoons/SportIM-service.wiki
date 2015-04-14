@@ -4,17 +4,16 @@ To obtain a session ID, see the [Session API](https://github.com/TheLoons/SportI
 
 After receiving a session ID for your event, you can start/end the game, add goals, fouls, and passes by visiting the following APIs:
 
-- [Session](Soccer Session API)
 - [Time](Soccer Time API)
 - [Goal](Soccer Goal API)
 - [Foul](Soccer Foul API)
-- [Pass](Soccer Passing API)
-- [Aggregation](Soccer Aggregation API)
+- [Pass](Passing API)
+- [Aggregation](Aggregation API)
 
-To retrieve statistics once recorded, use the [aggregation API](Soccer Aggregation API).
+To retrieve statistics once recorded, use the [aggregation API](Aggregation API).
 
 ### Deleting statistics
 
 To delete an event's statistics, make a `DELETE` call on:
 
-    soccer/stats/event/{eventID}
+    rest/stats/event/{eventID}
