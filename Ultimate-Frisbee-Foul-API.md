@@ -1,0 +1,52 @@
+The foul API allows you to record and retrieve fouls committed during an event. After getting a [session ID](Session API), send that in a 'session' header, in addition to your usual 'token' header with your authentication token for the following calls:
+
+### Add fouls
+To add a foul, make a POST call to:
+
+    ultimate/foul/{eventID}
+
+With a JSON body of:
+
+    {
+        "player":"john@doe.com",
+        "teamID":1
+    }
+
+The possible responses are:
+
+**Success**: You've successfully posted a foul!
+
+    {
+        "status": {
+            "code": 200,
+            "message": ""
+        }
+    }
+
+**Not authorized**: Either your session ID is invalid or your authentication token is invalid.
+
+    {
+        "status": {
+            "code": 401,
+            "message": "Not authorized"
+        }
+    }
+
+**Malformed request**: Make sure you have the required fields listed above.
+
+    {
+        "status": {
+            "code": 401,
+            "message": "Malformed request"
+        }
+    }
+
+
+**Internal server error**: Something's gone wrong on the server side. Try again later and contact the server administrator.
+
+    {
+        "status": {
+            "code": 500,
+            "message": "Unable to start session"
+        }
+    }
