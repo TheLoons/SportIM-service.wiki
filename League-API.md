@@ -17,7 +17,7 @@ To update a league's details, simply PUT to the rest/league/{leagueID} with your
 ### Adding a team to a league
 To add a team to a league call:
 
-    rest/league/add/{leagueId}?teamId=<teamId>
+    rest/league/{leagueId}/add?teamId=<teamId>
 
 ### Viewing a league
 To get a league's detail, send a GET to:
