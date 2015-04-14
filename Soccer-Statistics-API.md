@@ -1,6 +1,6 @@
 In order to track statistics for an event, you must first obtain a session lock and ID. Once obtained, you must send the session ID in the 'session' header of all subsequent statistics tracking requests, in addition to your 'token' header containing the user authentication token.
 
-To obtain a session ID, see the [Session API](https://github.com/TheLoons/SportIM-service/wiki/Soccer-Session-API) at path /soccer/session/{eventID}.
+To obtain a session ID, see the [Session API](Session API) at path /rest/session/{eventID}.
 
 After receiving a session ID for your event, you can start/end the game, add goals, fouls, and passes by visiting the following APIs:
 
