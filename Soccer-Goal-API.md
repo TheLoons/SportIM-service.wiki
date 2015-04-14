@@ -1,4 +1,4 @@
-The goal API allows you to manipulate the scoring in a game. After getting a [session ID](Soccer Session API), send that in a 'session' header, in addition to your usual 'token' header with your authentication token for the following calls:
+The goal API allows you to manipulate the scoring in a game. After getting a [session ID](Session API), send that in a 'session' header, in addition to your usual 'token' header with your authentication token for the following calls:
 
 ### Add goals
 To add a goal, make a POST call to:
