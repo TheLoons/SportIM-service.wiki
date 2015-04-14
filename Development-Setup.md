@@ -7,7 +7,7 @@
 ### Database setup
 After cloning the SportIM-service git repository, you'll need access to a SportIM MySQL database. If you already have access to one, you may skip this section.
 
-To clone the main SportIM-service database structure, first create a new database on your MySQL instance. Then, run the `dbbuildscript.sql` and `soccerdbbuildscript.sql` scripts in the `scripts` directory against your new database. All needed tables are created by this script.
+To clone the main SportIM-service database structure, first create a new database on your MySQL instance. Then, run the `dbbuildscript.sql`, `soccerdbbuildscript.sql`, and `ultimatedbbuildscript.sql` scripts in the `scripts` directory against your new database. All needed tables are created by this script.
 
 ### Building and running the project
 To build the service project, from your SportIM-service directory, run `mvn clean package`. This will build the project and generate a war file (`sportim.war`) in the `target` directory.
