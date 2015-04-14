@@ -10,7 +10,7 @@
         - [Tournament](Tournament API)
         - [User](User API)
     - Plugin APIs
-        - [General Usage](General Statistics API Usage)
+        - General Usage
             - [Sessions](Session API)
             - [Aggregation](Aggregation API)
             - [Passing](Passing API)
