@@ -10,7 +10,7 @@ The [general usage](General Usage) page includes information about typical reque
 - [User](User API)
 
 ### Plugin APIs
-- [General Usage](General Statistics API Usage)
+- General Usage
     - [Sessions](Session API)
     - [Aggregation](Aggregation API)
     - [Passing](Passing API)
