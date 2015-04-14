@@ -1,4 +1,4 @@
-The foul API allows you to record and retrieve fouls committed during an event. After getting a [session ID](Soccer Session API), send that in a 'session' header, in addition to your usual 'token' header with your authentication token for the following calls:
+The foul API allows you to record and retrieve fouls committed during an event. After getting a [session ID](Session API), send that in a 'session' header, in addition to your usual 'token' header with your authentication token for the following calls:
 
 ### Add fouls
 To add a foul (including red or yellow cards), make a POST call to:
