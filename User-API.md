@@ -29,20 +29,25 @@ To retrieve a user, simply GET, with authentication token in header "token", to 
         "phone": "8018675309"  
       }
     }
+
+
+### Editing user, and setting alert preferences
+To edit a user, and set alert preferences, after initial creation, simply use the following JSON to PUT to rest/user/alert/  
+
 JSON example for PUT:
 
-{  
-   "firstName": "Tony",  
-   "lastName": "Stark",  
-   "login": "ironman@stark.com",  
-   "phone": "8018675309",  
-   "gameAlert": 1,  
-   "practiceAlert": 2,  
-   "meetingAlert": 3,  
-   "otherAlert": 4,  
-   "receiveEmail": 1,  
-   "receiveText": 1  
-}
+    {  
+    "firstName": "Tony",  
+    "lastName": "Stark",  
+    "login": "ironman@stark.com",  
+    "phone": "8018675309",  
+    "gameAlert": 1,  
+    "practiceAlert": 2,  
+    "meetingAlert": 3,  
+    "otherAlert": 4,  
+    "receiveEmail": 1,  
+    "receiveText": 1  
+    }
 
 GET
 @Path("/alert")  
