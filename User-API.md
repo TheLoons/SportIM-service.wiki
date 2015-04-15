@@ -49,9 +49,46 @@ JSON example for PUT:
     "receiveText": 1  
     }
 
-GET
-@Path("/alert")  
-(@QueryParam("login") final String login, @HeaderParam("token") final String token)  
-PUT  
-@Path("/alert")  
-(@HeaderParam("token") final String token)  
+### Getting a user, once alerts have been set
+Simply send a GET request, with the token in the header, and the login as a query param: This will return a JSON response back with the format:
+{  
+    "status": {  
+      "code": 200,  
+      "message": "" 
+      }, 
+      "user": {    
+        "firstName": "Tony",  
+        "lastName": "Stark",  
+        "login": "ironman@stark.com",  
+        "phone": "8018675309",
+        "gameAlert": 1,  
+        "practiceAlert": 2,  
+        "meetingAlert": 3,  
+        "otherAlert": 4,  
+        "receiveEmail": 1,  
+        "receiveText": 1   
+      }  
+    }  
+
+With both the GET and PUT updates, the numbers associated with the preferences for "Game", "Practice", "Meeting", and "Other", represent the amount, in hours, that the user wishes to be notified.  
+  
+For the "Receive Email" and "Receive Text" numbers, this is a binary way of indicating "true" (1) or "false" (0).  
+
+### Delete a user
+To delete a user, simply send a DELETE request to the path rest/user/{login}, with the appropriate header token parameter. If allowed, you will receive a response JSON back in the format:  
+
+    { 
+     "status": { 
+      "code": 200,  
+      "message": "" 
+      }  
+    }  
+
+### Unauthorized error response
+If the user is not authorized to GET/POST/PUT/DELETE the player (i.e. Not the actual player), then a response will come back looking like:  
+    { 
+     "status": { 
+      "code": 401,  
+      "message": "Not authorized" 
+      }  
+    }  
