@@ -51,7 +51,7 @@ JSON example for PUT:
 
 ### Getting a user, once alerts have been set
 Simply send a GET request, with the token in the header, and the login as a query param: This will return a JSON response back with the format:
-{  
+    {  
     "status": {  
       "code": 200,  
       "message": "" 
@@ -86,9 +86,10 @@ To delete a user, simply send a DELETE request to the path rest/user/{login}, wi
 
 ### Unauthorized error response
 If the user is not authorized to GET/POST/PUT/DELETE the player (i.e. Not the actual player), then a response will come back looking like:  
-    { 
-     "status": { 
+
+    {  
+     "status": {  
       "code": 401,  
-      "message": "Not authorized" 
+      "message": "Not authorized"  
       }  
     }  
