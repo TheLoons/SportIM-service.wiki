@@ -6,7 +6,7 @@ To create team, POST the team JSON to rest/team, including your authentication t
 
     {
         "name":"The Loons",
-        "sport":"soccer"
+        "sport":"SOCCER"
     }
 
 You will receive a JSON response including the ID of your new team.
@@ -56,7 +56,7 @@ You will receive a response similar to:
             "name": "The Loons",
             "owner": "ironman@stark.com",
             "players": [
-            {
+                {
                     "firstName": "John",
                     "lastName": "Doe",
                     "login": "john@doe.com"
@@ -66,7 +66,8 @@ You will receive a response similar to:
                     "lastName": "Stark",
                     "login": "ironman@stark.com"
                 }
-            ]
+            ],
+            "sport":"SOCCER"
         }
     }
 
