@@ -88,7 +88,8 @@ If all goes well, you will receive a JSON response like the following:
             ],
             "players": [],
             "id": 101,
-            "editable": true
+            "editable": true,
+            "sport":"SOCCER"
         }
     }
 
