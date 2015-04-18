@@ -22,3 +22,6 @@
         - [Ultimate Frisbee](Ultimate Frisbee Statistics API)
             - [Point](Ultimate Frisbee Point API)
             - [Foul](Ultimate Frisbee Foul API)
+    - Alert Settings
+        - [Setup for Sendgrid](Sendgrid Setup)
+        - [Setup for Twilio](Twilio Setup)
