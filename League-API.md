@@ -6,7 +6,7 @@ To create league, POST the league JSON to rest/league, including your authentica
 
     {
         "name":"The League of Loons",
-        "sport":"soccer"
+        "sport":"SOCCER"
     }
 
 You will receive a JSON response including the ID of your new league.
@@ -47,7 +47,7 @@ You will receive a response similar to:
                     "owner": "john@doe.com"
                 }
             ],
-            "sport": "soccer"
+            "sport": "SOCCER"
         }
     }
 
