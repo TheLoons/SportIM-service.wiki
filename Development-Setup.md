@@ -18,6 +18,10 @@ To run your built project, set the following environment variables:
 * `DATABASE_PWD` - the database user's password
 * `ENCRYPTION_PASSWORD` - password to use for authentication token encryption
 * `PORT` - the port you want to run the service on
+* `SENDGRID_PASSWORD` - the password for your SendGrid account (used for sending alert emails)
+* `SENDGRID_USERNAME` - the username for your SendGrid account (used for sending alert emails)
+* `TWILIO_ACCOUNT_SID` - your Twilio account SID (used for sending alert texts)
+* `TWILIO_AUTH_TOKEN` - your Twilio auth token (used for sending alert texts)
 
 Run the service from your root SportIM service directory with:
 
